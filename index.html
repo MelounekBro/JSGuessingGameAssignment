@@ -12,11 +12,11 @@
         <h1>Hádej Číslo 1 až 100</h1>
         
         <div id="startSection" style="text-align: center;">
-            <button id="startButton" >Začít hru</button>
+            <button id="startButton" onclick="startGame()">Začít hru</button>
         </div>
         
         <div id="gameSection" class="hidden">
-            <form id="guessForm" class="game-form" >
+            <form id="guessForm" class="game-form" onsubmit="makeGuess(event)">
                 <input type="text" id="guessInput" placeholder="Zadej číslo 1-100" required>
                 <button type="submit">Hádat</button>
             </form>
@@ -24,7 +24,7 @@
             <div id="message" class="message"></div>
             
             <div style="text-align: center;">
-                <button id="restartButton" class="hidden" >Zkusit znovu</button>
+                <button id="restartButton" class="hidden" onclick="restartGame()" >Zkusit znovu</button>
             </div>
         </div>
         
