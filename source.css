@@ -1,0 +1,76 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-image: url("../GuessTheNumber/img/pexels-asadphoto-457882.jpg")
+}
+
+.container {
+
+    padding: 30px;
+
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+
+}
+
+.game-form {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.message {
+    text-align: center;
+    font-size: 20px;
+    margin: 20px 0;
+
+}
+
+.history {
+    margin-top: 40px;
+
+    padding-top: 20px;
+}
+
+.history h2 {
+    color: #464141;
+}
+
+.history-item {
+    background-color: #4e4a4a;
+    padding: 15px;
+    margin: 10px 0;
+
+}
+
+.attempts {
+    color: #b9aeae;
+    font-size: 14px;
+}

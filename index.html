@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number</title>
+    <link rel="stylesheet" href="../GuessTheNumber/source.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Hádej Číslo 1 až 100</h1>
+        
+        <div id="startSection" style="text-align: center;">
+            <button id="startButton" >Začít hru</button>
+        </div>
+        
+        <div id="gameSection" class="hidden">
+            <form id="guessForm" class="game-form" >
+                <input type="text" id="guessInput" placeholder="Zadej číslo 1-100" required>
+                <button type="submit">Hádat</button>
+            </form>
+            
+            <div id="message" class="message"></div>
+            
+            <div style="text-align: center;">
+                <button id="restartButton" class="hidden" >Zkusit znovu</button>
+            </div>
+        </div>
+        
+        <div class="history">
+            <h2>Historie her</h2>
+            <div id="historyList"></div>
+        </div>
+    </div>
+        <img src="../GuessTheNumber/img/anime-dance.gif">
+    <script src="../GuessTheNumber/script.js">
+    </script>
+</body>
+</html>
